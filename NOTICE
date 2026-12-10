@@ -1,0 +1,11 @@
+Vosk models for G2 Darts
+========================
+
+This site redistributes the following Vosk speech models, unmodified apart from
+repacking each .zip archive as .tar.gz:
+
+- vosk-model-small-en-us-0.15, Copyright 2020 Alpha Cephei Inc
+- vosk-model-small-nl-0.22, Alpha Cephei Inc
+
+Source: https://alphacephei.com/vosk/models
+License: Apache License 2.0 (see LICENSE)
